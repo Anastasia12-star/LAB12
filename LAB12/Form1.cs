@@ -60,7 +60,8 @@ namespace LAB12
             dataGridViewContacts.AutoGenerateColumns = true;
 
             bindingSource = new BindingSource();
-            dataGridViewContacts.DataSource = contacts;
+            bindingSource.DataSource = contacts;
+            dataGridViewContacts.DataSource = bindingSource;
 
             buttonAdd = new Button();
 
@@ -151,6 +152,7 @@ namespace LAB12
             }
 
             ContactDetails detailsForm = new ContactDetails(selectedContact);
+            detailsForm.Show();
             labelStatus.Text = "Открыта подробная информация о контакте: " + selectedContact.Name;
         }
 

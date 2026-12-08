@@ -13,10 +13,8 @@ namespace LAB12
         private TextBox textBoxName;
         private TextBox textBoxCity;
         private TextBox textBoxPhone;
-
         private Button buttonAdd;
         private Button buttonCancel;
-
         public Contact NewContact { get; private set; }
         public AddContact()
         {
